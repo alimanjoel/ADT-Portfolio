@@ -35,3 +35,9 @@ My goals in learning Application Development are to:
 - Learn how to use Git and GitHub for saving and sharing my work.
 - Develop simple mobile applications that can solve real-life problems.
 - Build a portfolio that shows my progress and learning in this course.
+
+## Contact Information
+
+**Facebook:** https://www.facebook.com/aliman.joel  
+**Instagram:** https://www.instagram.com/virexdavi/  
+**Mobile Number:** 09196299182
