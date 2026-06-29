@@ -2,7 +2,7 @@
 
 # ADT Portfolio
 
-### Mobile Application Development Portfolio
+### CC400 Application Development and Emerging Technologies
 
 Hi, I’m **Joel Aliman**  
 A 4th Year BSIT Student from **Saint Michael's College**
