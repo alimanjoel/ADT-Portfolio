@@ -1,0 +1,226 @@
+import { StyleSheet } from 'react-native';
+
+export const colors = {
+  background: '#F4F0E8',
+  surface: '#FFFDF8',
+  text: '#242826',
+  muted: '#70736F',
+  border: '#D8D1C6',
+  accent: '#B75C3A',
+  olive: '#65705E',
+  white: '#FFFFFF',
+};
+
+export const styles = StyleSheet.create({
+  screen: {
+    flex: 1,
+    backgroundColor: colors.background,
+  },
+  centerScreen: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 24,
+    backgroundColor: colors.background,
+  },
+  listContent: {
+    paddingHorizontal: 18,
+    paddingBottom: 30,
+  },
+  header: {
+    paddingTop: 18,
+    paddingBottom: 22,
+  },
+  brand: {
+    color: colors.accent,
+    fontSize: 14,
+    fontWeight: '900',
+    letterSpacing: 3,
+  },
+  pageTitle: {
+    marginTop: 10,
+    color: colors.text,
+    fontSize: 29,
+    fontWeight: '800',
+  },
+  pageText: {
+    marginTop: 8,
+    color: colors.muted,
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  card: {
+    marginBottom: 18,
+    overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 14,
+    backgroundColor: colors.surface,
+  },
+  productImage: {
+    width: '100%',
+    height: 205,
+    backgroundColor: '#ECE7DE',
+  },
+  cardBody: {
+    padding: 16,
+  },
+  metaRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  category: {
+    flex: 1,
+    color: colors.olive,
+    fontSize: 11,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+  },
+  rating: {
+    color: colors.text,
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  productName: {
+    marginTop: 9,
+    color: colors.text,
+    fontSize: 20,
+    fontWeight: '800',
+  },
+  description: {
+    marginTop: 7,
+    color: colors.muted,
+    fontSize: 13,
+    lineHeight: 19,
+  },
+  bottomRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginTop: 16,
+  },
+  price: {
+    color: colors.text,
+    fontSize: 20,
+    fontWeight: '900',
+  },
+  detailsButton: {
+    paddingHorizontal: 15,
+    paddingVertical: 10,
+    borderRadius: 8,
+    backgroundColor: colors.accent,
+  },
+  detailsButtonText: {
+    color: colors.white,
+    fontSize: 12,
+    fontWeight: '800',
+  },
+  pressed: {
+    opacity: 0.72,
+  },
+  loadingText: {
+    marginTop: 12,
+    color: colors.muted,
+    fontSize: 14,
+  },
+  errorCard: {
+    width: '100%',
+    padding: 20,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 14,
+    backgroundColor: colors.surface,
+  },
+  errorTitle: {
+    color: colors.text,
+    fontSize: 20,
+    fontWeight: '800',
+  },
+  errorText: {
+    marginTop: 7,
+    color: colors.muted,
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  retryButton: {
+    alignSelf: 'flex-start',
+    marginTop: 16,
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    borderRadius: 8,
+    backgroundColor: colors.text,
+  },
+  retryButtonText: {
+    color: colors.white,
+    fontSize: 13,
+    fontWeight: '800',
+  },
+  detailsContent: {
+    padding: 18,
+    paddingBottom: 34,
+  },
+  detailsImageBox: {
+    height: 290,
+    marginBottom: 18,
+    overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 14,
+    backgroundColor: '#ECE7DE',
+  },
+  detailsImage: {
+    width: '100%',
+    height: '100%',
+  },
+  detailsTitle: {
+    marginTop: 10,
+    color: colors.text,
+    fontSize: 27,
+    lineHeight: 32,
+    fontWeight: '900',
+  },
+  detailsPrice: {
+    marginTop: 8,
+    color: colors.accent,
+    fontSize: 23,
+    fontWeight: '900',
+  },
+  detailsDescription: {
+    marginTop: 14,
+    color: colors.muted,
+    fontSize: 15,
+    lineHeight: 23,
+  },
+  sectionTitle: {
+    marginTop: 26,
+    color: colors.text,
+    fontSize: 18,
+    fontWeight: '900',
+  },
+  detailsCard: {
+    marginTop: 12,
+    paddingHorizontal: 16,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 14,
+    backgroundColor: colors.surface,
+  },
+  detailRow: {
+    paddingVertical: 13,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.border,
+  },
+  detailLabel: {
+    color: colors.muted,
+    fontSize: 11,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+  },
+  detailValue: {
+    marginTop: 5,
+    color: colors.text,
+    fontSize: 14,
+    fontWeight: '600',
+  },
+});
